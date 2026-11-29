@@ -40,6 +40,8 @@ views:
         direction: DESC
       - property: 생성일시
         direction: DESC
+    columnSize:
+      file.name: 493
   - type: table
     name: 정리
     filters:
@@ -54,6 +56,8 @@ views:
       - formula.주차
       - formula.토론일
       - 생성일시
+    columnSize:
+      file.name: 171
   - type: table
     name: 토론
     filters:
