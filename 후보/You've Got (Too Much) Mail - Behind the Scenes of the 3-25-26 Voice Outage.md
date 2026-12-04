@@ -8,9 +8,9 @@ type: 후보
 한줄이유:
 관련링크: ["https://discord.com/blog/how-we-moved-discord-voice-to-the-edge"]
 태그: [incident, postmortem, elixir, kubernetes]
-선정주차:
-선정일:
-토론일:
+선정주차: W05
+선정일: 2026-12-04
+토론일: 2026-12-09
 ---
 
 # 개요
