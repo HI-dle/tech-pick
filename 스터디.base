@@ -56,6 +56,9 @@ views:
       - formula.주차
       - formula.토론일
       - 생성일시
+    sort:
+      - property: file.basename
+        direction: ASC
     columnSize:
       file.name: 171
   - type: table
