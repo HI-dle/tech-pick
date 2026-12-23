@@ -2,12 +2,16 @@
 type: 후보
 링크: https://techblog.lycorp.co.jp/ko/external-guardrails-for-ai-security
 출처: LY Corporation
-추천자: 박지은
-생성일시: "2026-12-18T00:00"
+추천자: 강혜주
+생성일시: 2026-12-18T00:00
 종류: 블로그
 한줄이유:
 관련링크: []
-태그: [ai, guardrail, security, llm]
+태그:
+  - ai
+  - guardrail
+  - security
+  - llm
 선정주차: W07
 선정일: 2026-12-17
 토론일: 2026-12-23
